@@ -1,0 +1,1 @@
+Wiki and Discord Bot created by **[techboy04gaming](https://techsgames.tk)**
