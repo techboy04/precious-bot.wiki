@@ -1,3 +1,5 @@
+# Commands
+
 ### Main Commands:
 
  - **help** - Displays a list of commands
