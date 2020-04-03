@@ -1,3 +1,5 @@
+# Installation
+
 ### Installation Steps
 
  1. Go to the [Precious Bot](https://www.preciousbot.tk/) website
