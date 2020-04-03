@@ -1,4 +1,4 @@
-# About/Contact
+## About/Contact
  - [Website](https://www.preciousbot.tk/)
  - [Discord Server](https://discord.gg/CZQrrjf)
  - [Feedbacky Page](https://app.feedbacky.net/b/preciousbot)
