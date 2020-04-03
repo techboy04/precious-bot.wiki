@@ -9,8 +9,8 @@ This Github contains the wiki for the Discord Bot so you can simply get to know 
 
 ## Contents
 
- - Features
- - Commands
- - Installation
- - FaQ
- - About/Contact
+ - [Features](https://github.com/techboy04/precious-bot/wiki/Features)
+ - [Commands](https://github.com/techboy04/precious-bot/wiki/Commands)
+ - [Installation](https://github.com/techboy04/precious-bot/wiki/Installation)
+ - [Frequently Asked Questions](https://github.com/techboy04/precious-bot/wiki/Frequently-Asked-Questions)
+ - [About/Contact](https://github.com/techboy04/precious-bot/wiki/About-Contact)
